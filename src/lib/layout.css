@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+	--color-background: #0b0b0c;
+	--color-foreground: #f5f5f7;
+
+	--color-highlight: oklch(0.6029 0.2047 298.59);
+	--color-url: oklch(0.5735 0.1727 259.41);
+}
+
+@layer base {
+	html {
+		background-color: var(--color-background);
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-family: 'Anonymous Pro', monospace;
+	}
+
+	a {
+		color: var(--color-url);
+	}
+
+	a:hover {
+		filter: brightness(125%);
+	}
+
+	a:active {
+		filter: brightness(75%);
+	}
+
+	body {
+		color: var(--color-foreground);
+		font-family: 'Anonymous Pro', monospace;
+	}
+}
