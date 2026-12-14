@@ -1,13 +1,13 @@
 <script>
-import BananaRun2 from "$lib/assets/games/banana-run-2.png";
-import BananaRun3 from "$lib/assets/games/banana-run-3.png";
-import BananaRun from "$lib/assets/games/banana-run.png";
-import BananaSouls from "$lib/assets/games/banana-souls.png";
-import CFPWatch from "$lib/assets/games/click-for-points-watch.png";
-import ClicksAndPoints from "$lib/assets/games/clicks-and-points.png";
-import Plat from "$lib/assets/games/plat.png";
-import ItchLogo from "$lib/assets/storefronts/itchio-logo-white.png";
-import TextBlock from "$lib/components/ui/TextBlock.svelte";
+import BananaRun2 from "#lib/assets/games/banana-run-2.png";
+import BananaRun3 from "#lib/assets/games/banana-run-3.png";
+import BananaRun from "#lib/assets/games/banana-run.png";
+import BananaSouls from "#lib/assets/games/banana-souls.png";
+import CFPWatch from "#lib/assets/games/click-for-points-watch.png";
+import ClicksAndPoints from "#lib/assets/games/clicks-and-points.png";
+import Plat from "#lib/assets/games/plat.png";
+import ItchLogo from "#lib/assets/storefronts/itchio-logo-white.png";
+import TextBlock from "#lib/components/ui/TextBlock.svelte";
 import { SITE_NAME } from '../../consts';
 import GameItem from '../../lib/components/ui/ItemElement.svelte';
 </script>

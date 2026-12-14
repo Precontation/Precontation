@@ -1,8 +1,8 @@
 <script lang="ts">
-	import favicon from '$lib/assets/favicon.ico';
-	import BackgroundEffect from '$lib/components/layout/BackgroundEffect.svelte';
-	import PageSwitcher from '$lib/components/layout/PageSwitcher.svelte';
-	import '$lib/layout.css';
+	import favicon from '#lib/assets/favicon.ico';
+	import BackgroundEffect from '#lib/components/layout/BackgroundEffect.svelte';
+	import PageSwitcher from '#lib/components/layout/PageSwitcher.svelte';
+	import '#lib/layout.css';
 	import { NAME } from '../consts';
 
 	let { children } = $props();

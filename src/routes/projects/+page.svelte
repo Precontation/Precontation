@@ -1,9 +1,9 @@
 <script>
-import GoobApp from "$lib/assets/projects/goobapp.png";
-import Goobsky from "$lib/assets/projects/goobsky.png";
-import WonkyWindow from "$lib/assets/projects/wonky-window.svg";
-import Yusic from "$lib/assets/projects/yusic.png";
-import TextBlock from "$lib/components/ui/TextBlock.svelte";
+import GoobApp from "#lib/assets/projects/goobapp.png";
+import Goobsky from "#lib/assets/projects/goobsky.png";
+import WonkyWindow from "#lib/assets/projects/wonky-window.svg";
+import Yusic from "#lib/assets/projects/yusic.png";
+import TextBlock from "#lib/components/ui/TextBlock.svelte";
 import { SITE_NAME } from '../../consts';
 import ProjectItem from '../../lib/components/ui/ItemElement.svelte';
 </script>

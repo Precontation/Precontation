@@ -2,7 +2,7 @@
 </div>
 
 <style>
-	@import '$lib/layout.css';
+	@import '#lib/layout.css';
 
     @property --angle {
         syntax: '<angle>';

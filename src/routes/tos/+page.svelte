@@ -1,5 +1,5 @@
 <script>
-	import TextBlock from "$lib/components/ui/TextBlock.svelte";
+	import TextBlock from "#lib/components/ui/TextBlock.svelte";
 	import { SITE_NAME } from "../../consts";
 
 </script>
