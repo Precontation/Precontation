@@ -4,12 +4,12 @@ import Goobsky from "#lib/assets/projects/goobsky.png";
 import WonkyWindow from "#lib/assets/projects/wonky-window.svg";
 import Yusic from "#lib/assets/projects/yusic.png";
 import TextBlock from "#lib/components/ui/TextBlock.svelte";
+import Title from "#lib/components/ui/Title.svelte";
 import { SITE_NAME } from '../../consts';
 import ProjectItem from '../../lib/components/ui/ItemElement.svelte';
 </script>
-<h1 class="mb-3 text-6xl"><a href="/">/</a>projects</h1>
-<p class="text-highlight">anything else i made that's NOT a game</p>
-<br />
+
+<Title subtitle="anything else i made that's NOT a game"><a href="/">/</a>projects</Title>
 
 <div class="flex flex-col gap-5">
     <ProjectItem

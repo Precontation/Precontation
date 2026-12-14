@@ -13,7 +13,7 @@
 <BackgroundEffect />
 
 <div class="flex flex-col h-dvh w-dvw">
-	<main class="m-20 mr-30 ml-30">
+	<main class="m-20 mx-5 md:mx-30">
 			{@render children()}
 			<br/>
 		<PageSwitcher />

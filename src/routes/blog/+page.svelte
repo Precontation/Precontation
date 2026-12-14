@@ -1,3 +1,6 @@
-<h1 class="mb-3 text-6xl"><a href="/">/</a>blog</h1>
-coming soon :)
-<br/>
+<script>
+	import Title from "#lib/components/ui/Title.svelte";
+
+</script>
+
+<Title subtitle="coming soon :)"><a href="/">/</a>blog</Title>

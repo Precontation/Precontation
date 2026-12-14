@@ -8,12 +8,12 @@ import ClicksAndPoints from "#lib/assets/games/clicks-and-points.png";
 import Plat from "#lib/assets/games/plat.png";
 import ItchLogo from "#lib/assets/storefronts/itchio-logo-white.png";
 import TextBlock from "#lib/components/ui/TextBlock.svelte";
+import Title from "#lib/components/ui/Title.svelte";
 import { SITE_NAME } from '../../consts';
 import GameItem from '../../lib/components/ui/ItemElement.svelte';
 </script>
-<h1 class="mb-3 text-6xl"><a href="/">/</a>games</h1>
-<p class="text-highlight">the good, the bad, and the ugly</p>
-<br />
+
+<Title subtitle="the good, the bad, and the ugly"><a href="/">/</a>games</Title>
 
 <div class="flex flex-col gap-5">
     <GameItem
