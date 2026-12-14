@@ -3,6 +3,7 @@
 	import BackgroundEffect from '$lib/components/layout/BackgroundEffect.svelte';
 	import PageSwitcher from '$lib/components/layout/PageSwitcher.svelte';
 	import '$lib/layout.css';
+	import { NAME } from '../consts';
 
 	let { children } = $props();
 </script>
@@ -18,5 +19,5 @@
 		<PageSwitcher />
 	</main>
 
-	<p class="text-gray-500 text-sm flex gap-2  pb-2 mt-auto place-content-center">© 2026 preca</p>
+	<p class="text-gray-500 text-sm flex gap-2  pb-2 mt-auto place-content-center">© 2026 {NAME}</p>
 </div>

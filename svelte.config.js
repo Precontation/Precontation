@@ -2,7 +2,7 @@ import adapter from '@sveltejs/adapter-cloudflare';
 import { mdsvex } from 'mdsvex';
 import { fileURLToPath } from 'node:url';
 
-const markdownLayout = fileURLToPath(new URL('./src/lib/MarkdownLayout.svelte', import.meta.url));
+const markdownLayout = fileURLToPath(new URL('./src/lib/components/ui/MarkdownLayout.svelte', import.meta.url));
 
 /** @type {import('@sveltejs/kit').Config} */
 const config = {

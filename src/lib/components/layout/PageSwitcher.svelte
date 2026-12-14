@@ -1,6 +1,12 @@
 <script lang="ts">
 	// Create an array of strings to store the pages.
-	const pages: Record<string, string> = { home: '/', about: '/about', games: '/games', music: 'https://yusic.net', chat: 'https://goobapp.pages.dev'};
+	const pages: Record<string, string> = {
+		home: '/',
+		about: '/about',
+		games: '/games',
+		projects: '/projects',
+		music: 'https://yusic.net/profile/019ec63c-39f7-75ef-ae04-5abcff52bab6',
+	};
 </script>
 
 {#each Object.entries(pages) as [page, href], i (i)}

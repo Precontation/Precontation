@@ -1,6 +1,6 @@
 <script>
 import { page } from '$app/stores';
-import TextBlock from './components/ui/TextBlock.svelte';
+import TextBlock from './TextBlock.svelte';
   let { children, title, date } = $props();
 </script>
 <h1 class="mb-3 text-6xl"><a href="/blog">blog/</a>{$page.url.pathname.replace("/blog/", "")}</h1>
