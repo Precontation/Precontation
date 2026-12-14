@@ -1,5 +1,5 @@
 <script lang="ts">
-	import TextBlock from "$lib/components/ui/TextBlock.svelte";
+	import TextBlock from "#lib/components/ui/TextBlock.svelte";
 	import type { Snippet } from "svelte";
     let { title, description, image, children }: {title: string, description: string, image: string, children?: Snippet} = $props()
 </script>

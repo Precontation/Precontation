@@ -1,5 +1,5 @@
 <script>
-	import { SPLASHES } from "$lib/splashes";
+	import { SPLASHES } from "#lib/splashes.ts";
 	import { onMount } from "svelte";
 	import { SITE_NAME } from "../consts";
 
