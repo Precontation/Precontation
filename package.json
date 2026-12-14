@@ -1,8 +1,9 @@
 {
 	"name": "precontation.me",
 	"private": true,
-	"version": "0.0.1",
+	"version": "1.0.0",
 	"type": "module",
+	"packageManager": "pnpm@12.23.0",
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build && pnpm run cf:assetsignore",
