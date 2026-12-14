@@ -4,4 +4,4 @@ I like coding (obviously; this is github after all) and gaming, and I can't thin
 
 hmm
 
-uh idk ill finish this later... maybe
+uh idk ill finish this later maybe

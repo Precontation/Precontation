@@ -1,5 +1,6 @@
 <script>
 	import TextBlock from "$lib/components/ui/TextBlock.svelte";
+	import { SITE_NAME } from "../../consts";
 
 </script>
 <h1 class="mb-3 text-6xl"><a href="/">/</a>about</h1>
@@ -11,6 +12,6 @@
     <br/>
     <p>hmm</p>
     <br/>
-    <p>uh idk ill finish this later... maybe</p>
+    <p>uh idk ill finish this later maybe probably not</p>
 </TextBlock>
-<title>about • preca.dev</title>
+<title>about • {SITE_NAME}</title>
