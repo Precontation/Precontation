@@ -1,4 +1,5 @@
 <script>
+	import Title from "#lib/components/ui/Title.svelte";
 	import { SPLASHES } from "#lib/splashes.ts";
 	import { onMount } from "svelte";
 	import { SITE_NAME } from "../consts";
@@ -10,6 +11,5 @@
 		funText = SPLASHES[Math.floor(Math.random() * SPLASHES.length)];
 	})
 </script>
-<h1 class="mb-3 text-6xl">{SITE_NAME}</h1>
-<p class="text-highlight">{funText}</p>
+<Title subtitle={funText} isHome={true}>{SITE_NAME}</Title>
 <title>{SITE_NAME}</title>

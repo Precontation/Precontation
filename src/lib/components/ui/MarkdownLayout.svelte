@@ -1,14 +1,13 @@
 <script>
   import { page } from '$app/state';
   import TextBlock from './TextBlock.svelte';
+  import Title from './Title.svelte';
   let { children, title, date } = $props();
 </script>
 
-<h1 class="mb-3 text-6xl">
+<Title>
   <a href="/blog">blog/</a>{page.url.pathname.replace("/blog/", "")}
-</h1>
-
-<br />
+</Title>
 
 <TextBlock>
     <div class="prose-container">
