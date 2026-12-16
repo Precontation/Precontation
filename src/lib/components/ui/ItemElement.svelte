@@ -9,7 +9,7 @@
     <br />
     <div class="flex gap-10 flex-wrap">
         <img src={image} alt="{title} preview image" width="200" height="200" class='object-contain basis-50 shrink-0 rounded-theme'>
-        <p class="wrap-break-word min-w-50 flex-1">{description}</p>
+        <p class="wrap-break-word min-w-50 flex-1 whitespace-pre-line">{@html description}</p>
     </div>
 
     <br/>

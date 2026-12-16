@@ -39,7 +39,9 @@ import GameItem from '../../lib/components/ui/ItemElement.svelte';
 
     <GameItem
     title="clicks & points"
-    description="As the sequel to the world-renowned game Click For Points, I decided to actually make something decent. It's still a work-in-progress, but it's getting fun! This is by far my best and highest effort game so far. Additionally, I moved from Unity in my older projects to Godot for the first time, and I won't look back!"
+    description={`As the sequel to the world-renowned game Click For Points, I decided to actually make something decent. It's still a work-in-progress, but it's getting fun! This is by far my best and highest effort game so far. Additionally, I moved from Unity in my older projects to Godot for the first time, and I won't look back!
+    
+    Also, my friend really wanted this, so if you want the Android SHA-256 certificate fingerprint, here it is: <code>8d60c3860ead2e99d7e6d65eb2f25b3334e262cf80fcbb76f70b906f7bd83844</code>`}
     image={ClicksAndPoints}>
         <a href="https://precontation.itch.io/clicks-and-points" target="_blank" rel="noopener noreferrer" class="link-bg">Play on<img src={ItchLogo} alt="itch.io" width="150"></a>
         <a href="https://clicks-and-points.precontation.me/" target="_blank" rel="noopener noreferrer" class="link-bg">or just here (boringggg)</a>
