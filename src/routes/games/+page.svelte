@@ -18,7 +18,7 @@ import GameItem from '../../lib/components/ui/ItemElement.svelte';
 
 <div class="flex flex-col gap-5">
     <GameItem
-    title={"click for points"}
+    title="click for points"
     description="My first (and still my only) game I've published on Steam! Quick warning-it's not good. But it's cool to brag about how I have a game on Steam!"
     image={'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2159370/header.jpg?t=1722301550'}>
             <iframe src="https://store.steampowered.com/widget/2159370/"
@@ -30,7 +30,7 @@ import GameItem from '../../lib/components/ui/ItemElement.svelte';
     </GameItem>
 
     <GameItem
-    title={"click for points watch"}
+    title="click for points watch"
     description="No game can go without its watchOS companion app! I just had some fun learning a bit of SwiftUI to make this lil' clicker game for your Apple Watch :)"
     image={CFPWatch}>    
         <a href="https://apps.apple.com/us/app/click-for-points-watch/id6748975895?itscg=30200&itsct=apps_box_badge&mttnsubad=6748975895" style="display: inline-block;">
