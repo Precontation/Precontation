@@ -7,6 +7,7 @@ import CFPWatch from "#lib/assets/games/click-for-points-watch.png";
 import ClicksAndPoints from "#lib/assets/games/clicks-and-points.png";
 import Plat from "#lib/assets/games/plat.png";
 import ItchLogo from "#lib/assets/storefronts/itchio-logo-white.png";
+import DownloadFromGithubRelease from "#lib/components/ui/DownloadFromGithubRelease.svelte";
 import TextBlock from "#lib/components/ui/TextBlock.svelte";
 import Title from "#lib/components/ui/Title.svelte";
 import { SITE_NAME } from '../../consts';
@@ -43,6 +44,8 @@ import GameItem from '../../lib/components/ui/ItemElement.svelte';
     
     Also, my friend really wanted this, so if you want the Android SHA-256 certificate fingerprint, here it is: <code>8d60c3860ead2e99d7e6d65eb2f25b3334e262cf80fcbb76f70b906f7bd83844</code>`}
     image={ClicksAndPoints}>
+        <DownloadFromGithubRelease apiUrl="https://api.github.com/repos/Precontation/clicks-and-points/releases?per_page=1" class="link-bg"/>
+        <a href="https://github.com/Precontation/clicks-and-points/releases" target="_blank" rel="noopener noreferrer" class="link-bg">View release history</a>
         <a href="https://precontation.itch.io/clicks-and-points" target="_blank" rel="noopener noreferrer" class="link-bg">Play on<img src={ItchLogo} alt="itch.io" width="150"></a>
         <a href="https://clicks-and-points.precontation.me/" target="_blank" rel="noopener noreferrer" class="link-bg">or just here (boringggg)</a>
         <a href="https://testflight.apple.com/join/zay7hvxT" target="_blank" rel="noopener noreferrer" class="link-bg">Join the iOS beta!</a>
@@ -103,18 +106,3 @@ import GameItem from '../../lib/components/ui/ItemElement.svelte';
 </div>
 
 <title>games • {SITE_NAME}</title>
-
-<style>
-    .link-bg {
-        border-radius: var(--radius-theme);
-        padding: calc(var(--spacing) * 5);
-        align-items: center;
-        align-content: center;
-        background-color: rgb(255 255 255 / 10%);
-        color: white;
-    }
-
-    .link-bg:hover {
-        background-color: rgb(255 255 255 / 5%);
-    }
-</style>
