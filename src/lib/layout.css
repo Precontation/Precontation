@@ -40,4 +40,17 @@
 		backdrop-filter: blur(10px);
 		word-break: break-all;
 	}
+
+	.link-bg {
+        border-radius: var(--radius-theme);
+        padding: calc(var(--spacing) * 5);
+        align-items: center;
+        align-content: center;
+        background-color: rgb(255 255 255 / 10%);
+        color: white;
+    }
+
+    .link-bg:hover {
+        background-color: rgb(255 255 255 / 5%);
+    }
 }
