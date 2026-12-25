@@ -1,7 +1,7 @@
 export const SPLASHES: Array<string> = [
   "wow what a cool website",
   "you know what's for breakfast?",
-  "I am two splashes in and already idealess",
+  "idk whag to put here",
   "I'm hungry",
   "why are you here?",
   "no",
